@@ -1,4 +1,4 @@
-Disaster Group;Disaster Subgroup;Disaster Type;Disaster Subtype;Event Name;Country;Location;Origin;Associated Types;Magnitude;Magnitude Scale;Start Year;Total Deaths;No. Injured;No. Affected;No. Homeless;Total Affected;Insured Damage ('000 US$);Insured Damage, Adjusted ('000 US$);Total Damage ('000 US$);Total Damage, Adjusted ('000 US$);CPI
+Disaster Group;Disaster Subgroup;Disaster Type;Disaster Subtype;Event Name;Country;Location;Origin;Associated Types;Magnitude;Magnitude Scale;Start Year;Total Deaths;No. Injured;Number of Affected;No. Homeless;Total Affected;Insured Damage ('000 US$);Insured Damage, Adjusted ('000 US$);Total Damage ('000 US$);Total Damage, Adjusted ('000 US$);CPI
 Technological;Miscellaneous accident;Fire (Miscellaneous);Fire (Miscellaneous);;Morocco;Rabat;;;;;1969;;20;5500;;5520;;;500;4153;12,03909708
 Technological;Miscellaneous accident;Explosion (Miscellaneous);Explosion (Miscellaneous);Sauna;Morocco;Tetouan;;;;;1994;37;;;;;;;;;48,6459381
 Technological;Miscellaneous accident;Fire (Miscellaneous);Fire (Miscellaneous);Prison;Morocco;Oukacha;;;;;1997;28;;;;;;;;;52,67993394
